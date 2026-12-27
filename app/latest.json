@@ -1,7 +1,8 @@
 {
-  "versionCode": 0,
-  "versionName": "0.0",
-  "apk": "",
-  "sha256": "",
-  "notes": "No release yet."
+  "versionCode": 1,
+  "versionName": "0.1",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.1/Reelworks-0.1.apk",
+  "sha256": "9fe5b122f7b4221957f45d27f3bcf024e0b748794aa609b60b2c41ddce56f090",
+  "size": 2025185,
+  "notes": "First release: the full on-device Shorts crew (research, script, fact-check, voice, captions, render, schedule and upload to YouTube), scheduler with auto-heal, all screens and first-run setup."
 }
