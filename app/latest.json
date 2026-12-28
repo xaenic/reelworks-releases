@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.9.1",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.1/Reelworks-0.9.1.apk",
-  "sha256": "9fc0ec0381ff880b98649f84198033bc414648e55dbbc137b9b1df7928f6ea62",
-  "size": 4407045,
-  "notes": "Reelworks 0.9.1: when Groq needs the Orpheus voice terms accepted, Settings > Voice shows a button that opens the right Groq page; other voice errors now show Groq's real reason."
+  "versionCode": 12,
+  "versionName": "0.9.3",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.3/Reelworks-0.9.3.apk",
+  "sha256": "f9bb7dc31289ce2a5ded75dc3736d61bbdac46639c9fce61a1c59abc1a728a6b",
+  "size": 4423433,
+  "notes": "Reelworks 0.9.3: Tagalog videos can be read by a natural Filipino voice from Gemini (Gemini key) or OpenAI (ChatGPT sign-in): pick and play samples in Settings > Voice > Tagalog videos. Every video now tries natural voices (Groq, OpenAI, Gemini) before the robotic phone voice. Steps that finish with a warning (like Ada when no picture could be painted) have Retry from here. Settings > Scene pictures > Test each painter shows exactly why a provider can't paint. Google accounts now try every image model. ChatGPT scripts no longer fail with the 'json' error."
 }
