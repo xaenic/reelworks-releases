@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.10.0",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.10.0/Reelworks-0.10.0.apk",
-  "sha256": "ec8ba628b5d7b22629f46acd2a92e106ad7dc33847ca0e1e2bbe28176ab6caf2",
-  "size": 4456341,
-  "notes": "Reelworks 0.10.0: real animation instead of AI pictures. Every video is now an animated cartoon story, whatever the topic. New video types: Kwento (a made-up funny or relatable story; no research or fact check), Alam mo ba? (facts and history, researched on the web) and Reddit story. Videos can be 1, 1.5, 2 or 3 minutes (Settings > Video > Length). Characters now talk with real mouth shapes and have proper hands. Coming next: Filipino places, scooters and tricycles, objects and cards that fit each topic, one-word captions and sound bursts."
+  "versionCode": 17,
+  "versionName": "0.11.0",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.11.0/Reelworks-0.11.0.apk",
+  "sha256": "628e1434787899282ceb17a3469e6191ea9824d08df2cc8c13eec3c43d7a88a1",
+  "size": 4505497,
+  "notes": "Reelworks 0.11.0: the real animated story look. Characters live in Filipino places (barangay streets, sari-sari stores, motor shops, plazas, jeepney stops, carinderias...), ride scooters, tricycles and jeepneys, and react with comic bursts (BRUUUM!), music notes, thought bubbles and crowds. Captions show one big word at a time, the camera swoops between close-ups and wide shots, and each topic gets its own objects (painted, cut out and animated: an aircon with a face, a remote, a bill), name banners and cards (versus, lesson, calendar, map, portrait, badge, checklist, big number). The Explainer style no longer has a presenter."
 }
