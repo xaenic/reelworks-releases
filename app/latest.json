@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.9.6",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.6/Reelworks-0.9.6.apk",
-  "sha256": "797fc221d8fa2a7f1961e65597f3b8fe027f81d5f54ea52133ac3a2c37158e1b",
-  "size": 4439813,
-  "notes": "Reelworks 0.9.6: no avatar in the videos. New video type Reddit story: Iris picks this week's top story from Filipino subreddits (r/OffMyChestPH, r/adultingph, r/CasualPH, r/ChikaPH...) or English ones, or one post you link, and the crew retells it anonymously. Reddit blocks most phones that aren't signed in, so add a free Reddit app ID in Settings > Research. Iris no longer needs Wikipedia: with ChatGPT or Gemini she searches the web (Settings > Research: Wikipedia then web, web first, or Wikipedia only)."
+  "versionCode": 16,
+  "versionName": "0.10.0",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.10.0/Reelworks-0.10.0.apk",
+  "sha256": "ec8ba628b5d7b22629f46acd2a92e106ad7dc33847ca0e1e2bbe28176ab6caf2",
+  "size": 4456341,
+  "notes": "Reelworks 0.10.0: real animation instead of AI pictures. Every video is now an animated cartoon story, whatever the topic. New video types: Kwento (a made-up funny or relatable story; no research or fact check), Alam mo ba? (facts and history, researched on the web) and Reddit story. Videos can be 1, 1.5, 2 or 3 minutes (Settings > Video > Length). Characters now talk with real mouth shapes and have proper hands. Coming next: Filipino places, scooters and tricycles, objects and cards that fit each topic, one-word captions and sound bursts."
 }
