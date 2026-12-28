@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.5/Reelworks-0.5.apk",
-  "sha256": "1fb22ae4413a195bf59bef36bdc0969a26fb9ac00bceb476293c8bd8daa1c70c",
-  "size": 4206333,
-  "notes": "Reelworks 0.5: cartoon videos now look like the TikTok explainer style: simple doodle people with round heads and big brows on a dark glowing stage with warm lights, close-up cuts and slow zooms. Product videos follow the proven script order: the problem, why it happens, what you need, the product, how to use it, then the call to action."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.6/Reelworks-0.6.apk",
+  "sha256": "eb163bd98ba1d76576b867cd1110f5200d367ac03fbb305aa213ee0d0e4aadf5",
+  "size": 4255617,
+  "notes": "Reelworks 0.6, a full overhaul. New video engine: every line is its own scene in a real place (city streets, TV studios, control rooms, homes, salons, shops), with several characters who walk, gesture and react, changing camera shots and colorful word-by-word captions. A new, simpler app: Make a video in four steps, a clear Home, a proper video player, a cleaner Library. New AI sign-in: Google (Antigravity) with multiple accounts that rotate when one runs out, and Sign in with ChatGPT."
 }
