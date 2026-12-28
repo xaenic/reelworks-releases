@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.1/Reelworks-0.1.apk",
-  "sha256": "9fe5b122f7b4221957f45d27f3bcf024e0b748794aa609b60b2c41ddce56f090",
-  "size": 2025185,
-  "notes": "First release: the full on-device Shorts crew (research, script, fact-check, voice, captions, render, schedule and upload to YouTube), scheduler with auto-heal, all screens and first-run setup."
+  "versionCode": 2,
+  "versionName": "0.2",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.2/Reelworks-0.2.apk",
+  "sha256": "9d9d5c3a64f2fbdfc19b5f4c370ff9a30780ff08d029408e3c3bbb098d316074",
+  "size": 3436838,
+  "notes": "Reelworks 0.2: a new light, glowing design with a cute bot icon and splash; Pipkin, a 3D detective host who talks along in every Short (turn off in Settings); Tagalog videos (Settings > Videos); Facebook Reels to your Page (needs the one-time Meta app setup)."
 }
