@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.9.4",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.4/Reelworks-0.9.4.apk",
-  "sha256": "aaffd69349566041d3169aa764987e1653433fce9cc52b544031f1aa5b4d4315",
+  "versionCode": 14,
+  "versionName": "0.9.5",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.5/Reelworks-0.9.5.apk",
+  "sha256": "e857735970d4e2a1c159311de15d769ab1c00af07ed4a9ca0dcdf5c2e3438658",
   "size": 4423429,
-  "notes": "Reelworks 0.9.4: ChatGPT accounts can now paint scene pictures (the request is streamed, as ChatGPT requires). Google accounts try gemini-3-pro-image, the only image model Antigravity serves, and the test shows every model's reason. The OpenAI voice option is gone: OpenAI does not allow its voice for ChatGPT plan sign-ins. For a real Filipino voice, add a free Gemini key and pick Gemini voice in Settings > Voice."
+  "notes": "Reelworks 0.9.5: scene pictures now work for free with Pollinations (no sign-up). Without a key it paints one picture every 45 seconds with a small logo, so a video takes a few minutes longer; a Pollinations key (Settings > Scene pictures) removes the wait and the logo. A painter that refuses (no image model, needs billing) is skipped for the rest of the video instead of being asked for every picture."
 }
