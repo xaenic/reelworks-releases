@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.4/Reelworks-0.4.apk",
-  "sha256": "3d82b81850680db205ce389ddc65445acc555de5d7031444f8f4d63145406540",
+  "versionCode": 5,
+  "versionName": "0.5",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.5/Reelworks-0.5.apk",
+  "sha256": "1fb22ae4413a195bf59bef36bdc0969a26fb9ac00bceb476293c8bd8daa1c70c",
   "size": 4206333,
-  "notes": "Reelworks 0.4: a minimalist, modern redesign with the Inter font, plain words everywhere and advanced options tucked away; a new six-step setup (what you make, language, AI key, accounts, posting times); Home shows what's happening, what's next and anything that needs you."
+  "notes": "Reelworks 0.5: cartoon videos now look like the TikTok explainer style: simple doodle people with round heads and big brows on a dark glowing stage with warm lights, close-up cuts and slow zooms. Product videos follow the proven script order: the problem, why it happens, what you need, the product, how to use it, then the call to action."
 }
