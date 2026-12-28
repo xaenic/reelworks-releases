@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.3/Reelworks-0.3.apk",
-  "sha256": "9b08837413c0ad158eeef4f8aed08861f1e717abbdd3e0fa61730f52d83893e2",
-  "size": 3514973,
-  "notes": "Reelworks 0.3: a flat, cleaner light and dark design with a live Run view that shows each agent working; new video formats (mystery, tips & explainers, product videos with your photo and facts); a new cute cartoon style with bold TikTok captions; TikTok posting (inbox draft or direct, at the slot time); Facebook now posts after YouTube as intended."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.4/Reelworks-0.4.apk",
+  "sha256": "3d82b81850680db205ce389ddc65445acc555de5d7031444f8f4d63145406540",
+  "size": 4206333,
+  "notes": "Reelworks 0.4: a minimalist, modern redesign with the Inter font, plain words everywhere and advanced options tucked away; a new six-step setup (what you make, language, AI key, accounts, posting times); Home shows what's happening, what's next and anything that needs you."
 }
