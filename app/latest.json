@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.11.0",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.11.0/Reelworks-0.11.0.apk",
-  "sha256": "628e1434787899282ceb17a3469e6191ea9824d08df2cc8c13eec3c43d7a88a1",
-  "size": 4505497,
-  "notes": "Reelworks 0.11.0: the real animated story look. Characters live in Filipino places (barangay streets, sari-sari stores, motor shops, plazas, jeepney stops, carinderias...), ride scooters, tricycles and jeepneys, and react with comic bursts (BRUUUM!), music notes, thought bubbles and crowds. Captions show one big word at a time, the camera swoops between close-ups and wide shots, and each topic gets its own objects (painted, cut out and animated: an aircon with a face, a remote, a bill), name banners and cards (versus, lesson, calendar, map, portrait, badge, checklist, big number). The Explainer style no longer has a presenter."
+  "versionCode": 18,
+  "versionName": "0.11.1",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.11.1/Reelworks-0.11.1.apk",
+  "sha256": "9ffab2e502922bdbd5b1b6eb17cbc5ca7d38121bd8bee94d97f1ac5be3763d6a",
+  "size": 4521877,
+  "notes": "Reelworks 0.11.1: new characters for the animated stories: big round heads, small expressive faces, thin limbs and Filipino everyday clothes (caps, hoodies, polo shirts, Lola's flowered duster, tsinelas). New moves: run, jump, angry stomp, shocked jump, sit on a monobloc, eat, call on the phone, and ride. Objects can now have faces and talk, and characters hold painted objects in their hands."
 }
