@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "0.9.3",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.3/Reelworks-0.9.3.apk",
-  "sha256": "f9bb7dc31289ce2a5ded75dc3736d61bbdac46639c9fce61a1c59abc1a728a6b",
-  "size": 4423433,
-  "notes": "Reelworks 0.9.3: Tagalog videos can be read by a natural Filipino voice from Gemini (Gemini key) or OpenAI (ChatGPT sign-in): pick and play samples in Settings > Voice > Tagalog videos. Every video now tries natural voices (Groq, OpenAI, Gemini) before the robotic phone voice. Steps that finish with a warning (like Ada when no picture could be painted) have Retry from here. Settings > Scene pictures > Test each painter shows exactly why a provider can't paint. Google accounts now try every image model. ChatGPT scripts no longer fail with the 'json' error."
+  "versionCode": 13,
+  "versionName": "0.9.4",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.4/Reelworks-0.9.4.apk",
+  "sha256": "aaffd69349566041d3169aa764987e1653433fce9cc52b544031f1aa5b4d4315",
+  "size": 4423429,
+  "notes": "Reelworks 0.9.4: ChatGPT accounts can now paint scene pictures (the request is streamed, as ChatGPT requires). Google accounts try gemini-3-pro-image, the only image model Antigravity serves, and the test shows every model's reason. The OpenAI voice option is gone: OpenAI does not allow its voice for ChatGPT plan sign-ins. For a real Filipino voice, add a free Gemini key and pick Gemini voice in Settings > Voice."
 }
