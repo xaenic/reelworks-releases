@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.7/Reelworks-0.7.apk",
-  "sha256": "f07106d8caddb73d6cd10bbf3f333952ef5aa04dd12e3811f99f38d6da4707f6",
-  "size": 4325233,
-  "notes": "Reelworks 0.7: new Explainer (split screen) style. Animated graphics on top that show every line (versus cards, phone chats, checklists, stamps, 'the trick' banner, numbers, product card) with a cute mascot and a 1-2-3-4 step tracker, two-word captions in the middle, and the presenter talking below in a warm studio. Pick Cartoon story, Explainer or Linocut for any video in Make a video."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.8/Reelworks-0.8.apk",
+  "sha256": "d10dc5aefdad22bc252c4b76a09d1f211501202d507e64304db6c5cd57f71a9d",
+  "size": 4390817,
+  "notes": "Reelworks 0.8: your AI providers now paint the scenes. New Illustrated (AI scenes) style, the default for mysteries and products: Ada the art director plans a picture for every line (the places, objects and people it talks about) and your Google, ChatGPT or Gemini account paints it; the pictures move like film with 3D camera moves, rain, embers, dust, light rays, lightning and real transitions. Cartoon characters move far better (real walks, jumps, gestures, blinking, lip sync, camera moves). Tagalog videos now use the natural Groq voice. Choose who paints in Settings, Video."
 }
