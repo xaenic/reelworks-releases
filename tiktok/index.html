@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reelworks · TikTok sign-in</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f7f7f8; color: #1b1b1f; }
+  main { max-width: 360px; padding: 24px; text-align: center; }
+  a.button { display: inline-block; margin-top: 16px; padding: 12px 20px; border-radius: 10px; background: #1b1b1f; color: #fff; text-decoration: none; font-weight: 600; }
+  p { color: #55555c; line-height: 1.5; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Back to Reelworks…</h1>
+  <p>This page only passes TikTok's sign-in code to the Reelworks app on your phone. Nothing is stored here.</p>
+  <a class="button" id="open" href="reelworks://tiktok">Open Reelworks</a>
+</main>
+<script>
+  // Hand the code and state from TikTok to the app. No data leaves this page.
+  var target = "reelworks://tiktok" + window.location.search;
+  document.getElementById("open").href = target;
+  window.location.replace(target);
+</script>
+</body>
+</html>
