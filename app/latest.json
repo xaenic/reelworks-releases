@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9/Reelworks-0.9.apk",
-  "sha256": "ae2c626898b0b9bb308e6a91ab4c5feb381be1a9dc6f9d3125972b91cb174a6a",
-  "size": 4407041,
-  "notes": "Reelworks 0.9: the whole app is redesigned. A clean, light, modern look (Geist type, one violet accent, glow only on what's working, dark mode too) with a floating bar: Studio, Plan, Create, Library, You. Studio shows what needs you and the video being made right now. Create is one simple screen: pick the type, type the idea, pick a style (Illustrated first), and Make it. Plan has a week and month calendar, your ideas in order, swipe to skip and Fill this week. The Run screen shows the crew working: Ada's pictures appear one by one as they are painted, then the voice, the edit and posting. Library is a grid of your videos with a new player. A shorter 4-step setup explains signing in with Google or ChatGPT so the AI paints your scenes, and the Groq key for the natural voice. Voice preview in Settings."
+  "versionCode": 10,
+  "versionName": "0.9.1",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.9.1/Reelworks-0.9.1.apk",
+  "sha256": "9fc0ec0381ff880b98649f84198033bc414648e55dbbc137b9b1df7928f6ea62",
+  "size": 4407045,
+  "notes": "Reelworks 0.9.1: when Groq needs the Orpheus voice terms accepted, Settings > Voice shows a button that opens the right Groq page; other voice errors now show Groq's real reason."
 }
