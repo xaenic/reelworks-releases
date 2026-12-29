@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.12.0",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.12.0/Reelworks-0.12.0.apk",
-  "sha256": "601e4ddd834558535ea7853e5584fc071bf3974bf332a3e91348de5f40a640b2",
-  "size": 4538265,
-  "notes": "Music and sound effects: the AI picks a music mood (upbeat, funny, chill, tense, sad, epic, mystery) and sound effects for each scene, with a swoosh between scenes. No more AI picture videos: everything is animated."
+  "versionCode": 21,
+  "versionName": "0.12.1",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.12.1/Reelworks-0.12.1.apk",
+  "sha256": "86209c067644b3a7e5eefbe1f658f4bf298e95b37396f8d014822d66bbeab307",
+  "size": 4538261,
+  "notes": "Videos are no longer limited to 1 minute: Auto length (default) lets the AI make each video as long as its story needs, up to 3 minutes. You can also pick 1, 1:30, 2 or 3 min right in New video."
 }
