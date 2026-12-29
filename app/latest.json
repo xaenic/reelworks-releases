@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.11.1",
-  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.11.1/Reelworks-0.11.1.apk",
-  "sha256": "9ffab2e502922bdbd5b1b6eb17cbc5ca7d38121bd8bee94d97f1ac5be3763d6a",
-  "size": 4521877,
-  "notes": "Reelworks 0.11.1: new characters for the animated stories: big round heads, small expressive faces, thin limbs and Filipino everyday clothes (caps, hoodies, polo shirts, Lola's flowered duster, tsinelas). New moves: run, jump, angry stomp, shocked jump, sit on a monobloc, eat, call on the phone, and ride. Objects can now have faces and talk, and characters hold painted objects in their hands."
+  "versionCode": 19,
+  "versionName": "0.11.2",
+  "apk": "https://github.com/xaenic/reelworks-releases/releases/download/v0.11.2/Reelworks-0.11.2.apk",
+  "sha256": "7d56adf81f86d92436a02e6b249f99488bcb2321307384312ac70b4faae91c09",
+  "size": 4521881,
+  "notes": "Stop the crew now really stops a stuck Short. Format chips no longer get cut off."
 }
